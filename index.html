@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Lokal sanntidsinformasjon, kollektivavganger fra Ruter og værstasjon for Svensenga og Korsvoll i Oslo.">
-  <title>Svensenga & Korsvoll Nabolag</title>
+  <meta name="description" content="Lokal sanntidsinformasjon, kollektivavganger fra Ruter, time-for-time-værvarsel og værstasjon for Svensenga og Korsvoll i Oslo.">
+  <title>Svensenga & Korsvoll Nabolag – Sanntid, Buss & Vær</title>
 
   <!-- Google tag (gtag.js) - Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P158V1H4FG"></script>
@@ -37,7 +37,7 @@
       color: var(--text);
       margin: 0;
       padding: 1rem 0.75rem;
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .container {
@@ -97,7 +97,7 @@
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.15rem;
+      padding: 1.2rem;
       box-shadow: 0 1px 3px rgba(0,0,0,0.05);
     }
 
@@ -112,16 +112,16 @@
     }
 
     .card h3 {
-      margin-top: 1rem;
+      margin-top: 1.1rem;
       margin-bottom: 0.35rem;
       font-size: 1rem;
       color: var(--text);
     }
 
     .card p {
-      margin: 0 0 0.75rem 0;
-      font-size: 0.92rem;
-      color: var(--text-muted);
+      margin: 0 0 0.85rem 0;
+      font-size: 0.95rem;
+      color: #334155;
     }
 
     .card p:last-child {
@@ -253,7 +253,38 @@
     .loading-text {
       font-size: 0.85rem;
       color: var(--text-muted);
-      font-style: italic;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    @media (min-width: 700px) {
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem;
+    }
+
+    .info-box h4 {
+      margin: 0 0 0.35rem 0;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .info-box p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #475569;
     }
 
     footer {
@@ -280,29 +311,32 @@
   <div class="container">
     <header>
       <h1>Svensenga & Korsvoll Nabolag</h1>
-      <p style="margin: 0; color: var(--text-muted);">Lokal sanntidsinformasjon & værstasjon</p>
+      <p style="margin: 0; color: var(--text-muted);">Lokal sanntidsinformasjon, rutetider og værstasjon</p>
       <nav class="nav-bar" aria-label="Hovedmeny">
         <a href="index.html" class="nav-link active">Sanntid & Vær</a>
         <a href="nabolaget.html" class="nav-link">Om nabolaget</a>
+        <a href="turguider.html" class="nav-link">Turguider</a>
         <a href="personvern.html" class="nav-link">Om siden & Personvern</a>
       </nav>
     </header>
 
-    <div class="dashboard-stack">
+    <main class="dashboard-stack">
 
       <!-- 1. ØVERST: Yr / MET Værvarsel -->
-      <section class="card">
+      <section class="card" aria-label="Time-for-time værvarsel">
         <h2>
           Varsel neste 10 timer
           <span style="font-size: 0.75rem; font-weight: normal; color: var(--text-muted);">Yr / MET</span>
         </h2>
         <div id="yr-forecast" class="forecast-strip">
-          <span class="loading-text">Laster værvarsel...</span>
+          <p class="loading-text">
+            Oppdatert time-for-time-varsel for Svensenga og Korsvoll (59,965° N, 10,750° Ø) fra Meteorologisk institutt med temperatur, nedbørsmengde og vindstyrke.
+          </p>
         </div>
       </section>
 
       <!-- 2. Ruter Sanntid (Korsvoll øverst, deretter Svensenga) -->
-      <section class="card">
+      <section class="card" aria-label="Bussavganger i sanntid">
         <h2>
           Buss i nærheten
           <span style="font-size: 0.75rem; font-weight: normal; color: var(--text-muted);">Oppdateres live</span>
@@ -310,19 +344,23 @@
 
         <!-- Korsvoll øverst -->
         <div class="stop-group">
-          <div class="stop-title">Korsvoll</div>
-          <div id="departures-korsvoll" class="loading-text">Henter avganger...</div>
+          <div class="stop-title">Korsvoll (Maridalsveien / Korsvollbakken)</div>
+          <div id="departures-korsvoll" class="loading-text">
+            Sanntidsavganger for busslinje 54 (Aker brygge – Kjelsås stasjon), linje 51 (Nydalen – Maridalen) samt nattbuss 11N og 12N.
+          </div>
         </div>
 
         <!-- Svensenga under -->
         <div class="stop-group">
           <div class="stop-title">Svensenga</div>
-          <div id="departures-svensenga" class="loading-text">Henter avganger...</div>
+          <div id="departures-svensenga" class="loading-text">
+            Sanntidsavganger for busslinje 25 (Majorstuen – Lørenskog stasjon) samt nattbuss 11N og 12N.
+          </div>
         </div>
       </section>
 
       <!-- 3. Lokale hurtiglenker -->
-      <section class="card">
+      <section class="card" aria-label="Lokale hurtiglenker">
         <h2>Lokale hurtiglenker</h2>
         <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.95rem;">
           <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
@@ -340,34 +378,62 @@
         </ul>
       </section>
 
-      <!-- 4. Netatmo Værkart -->
-      <section class="card">
+      <!-- 4. Praktisk nabolagsoversikt og ruteguide (Statisk, indekserbart innhold) -->
+      <article class="card">
+        <h2>Lokalportal for Svensenga og Korsvoll</h2>
+        <p>
+          <strong>svensenga.no</strong> er et lokalt oppslagsverk og sanntidsdashbord for beboere på Svensenga, Korsvoll og langs Maridalsveien i Bydel Nordre Aker i Oslo. Portalen samler oppdaterte kollektivavganger fra Ruter og Entur, time-for-time-værvarsel fra Meteorologisk institutt (Yr) og lokale temperaturmålinger fra værstasjonen i nabolaget.
+        </p>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <h4>Holdeplass Korsvoll (Linje 51 og 54)</h4>
+            <p>
+              Ligger i Maridalsveien ved Korsvollbakken. Linje 54 går hyppig sørover via Nydalen, Sagene og sentrum til Aker brygge, og nordover til Kjelsås stasjon. Linje 51 forbinder Nydalen T-bane med Maridalen.
+            </p>
+          </div>
+          <div class="info-box">
+            <h4>Holdeplass Svensenga (Linje 25)</h4>
+            <p>
+              Betjenes av linje 25 mellom Majorstuen og Lørenskog stasjon. Gir rask tverrforbindelse vestover til Tåsen og Ullevål sykehus, og østover til Storo og Sinsen.
+            </p>
+          </div>
+          <div class="info-box">
+            <h4>Lokalklima og værstasjon</h4>
+            <p>
+              Med beliggenhet helt nord i bydelen mot Maridalen og Nordmarka kan temperaturen på Svensenga ofte ligge 1–3 grader lavere enn i indre Oslo sentrum, spesielt på klare vinterkvelder.
+            </p>
+          </div>
+          <div class="info-box">
+            <h4>Turmuligheter rett fra døren</h4>
+            <p>
+              Kort gangavstand til lysløyper i Nordmarka, badeplassene ved Brekkedammen og Frysja, samt bilfri tur- og sykkelvei langs Akerselva ned mot byen.
+            </p>
+          </div>
+        </div>
+
+        <p style="margin-top: 1rem;">
+          Utforsk mer i vår <a href="nabolaget.html" style="color: var(--primary);">nabolagsguide for Svensenga og Korsvoll</a>, se forslag til lokale ruter i <a href="turguider.html" style="color: var(--primary);">turguider for Nordmarka og Akerselva</a>, eller les om datakilder og informasjonskapsler under <a href="personvern.html" style="color: var(--primary);">om siden og personvern</a>.
+        </p>
+      </article>
+
+      <!-- 5. Netatmo Værkart -->
+      <section class="card" aria-label="Lokalt værkart fra Netatmo">
         <h2>Været i nabolaget (Netatmo)</h2>
         <div class="map-container">
           <iframe 
             src="https://weathermap.netatmo.com/?stationid=70:ee:50:7f:f9:98&zoom=14.9" 
-            title="Netatmo Værkart"
+            title="Netatmo Værkart for Svensenga og Korsvoll"
             loading="lazy">
           </iframe>
         </div>
       </section>
 
-      <!-- 5. Kort introduksjon til portalen -->
-      <section class="card">
-        <h2>Lokalportal for Svensenga og Korsvoll</h2>
-        <p>
-          <strong>svensenga.no</strong> er et lokalt oppslagsverk og sanntidsdashbord for beboere på Svensenga, Korsvoll og langs Maridalsveien i Bydel Nordre Aker i Oslo. Her finner du oppdaterte bussavganger fra holdeplassene Korsvoll (linje 51 og 54) og Svensenga (linje 25), kombinert med lokalt time-for-time-værvarsel fra Meteorologisk institutt og sanntidsmålinger fra værstasjonen i nabolaget.
-        </p>
-        <p>
-          Les mer om <a href="nabolaget.html" style="color: var(--primary);">nærområdet, turmuligheter i Nordmarka og kollektivtilbudet</a>, eller se informasjon om <a href="personvern.html" style="color: var(--primary);">om siden og personvern</a>.
-        </p>
-      </section>
-
-    </div>
+    </main>
 
     <footer>
       <p>
-        &copy; svensenga.no | <a href="index.html">Forside</a> &middot; <a href="nabolaget.html">Om nabolaget</a> &middot; <a href="personvern.html">Personvern</a><br>
+        &copy; svensenga.no | <a href="index.html">Forside</a> &middot; <a href="nabolaget.html">Om nabolaget</a> &middot; <a href="turguider.html">Turguider</a> &middot; <a href="personvern.html">Personvern</a><br>
         Data levert av MET/Yr, Entur/Ruter & Netatmo
       </p>
     </footer>
