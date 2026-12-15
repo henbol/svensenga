@@ -3,241 +3,311 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Turguider og forslag til fotturer, sykkelturer og skiløyper med utgangspunkt fra Svensenga og Korsvoll i Oslo.">
-  <title>Turguider fra Svensenga & Korsvoll | Nordmarka, Maridalen & Akerselva</title>
+  <title>Turguider fra Svensenga &amp; Korsvoll – Nordmarka, Maridalen &amp; Akerselva | svensenga.no</title>
+  <meta name="description" content="Komplett oversikt over fotturer, sykkelturer, skiløyper og badeplasser med start fra Svensenga, Korsvoll og Brekke i Oslo. Filtrer etter aktivitet og sesong og les detaljerte rute- og etappeguider.">
+  <link rel="canonical" href="https://svensenga.no/turguider.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
-  <!-- Google tag (gtag.js) - Google Analytics 4 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:site_name" content="svensenga.no">
+  <meta property="og:title" content="Turguider fra Svensenga &amp; Korsvoll – Nordmarka, Maridalen &amp; Akerselva">
+  <meta property="og:description" content="Sammenlign distanse, stigning, sesong og underlag for de beste turene rett utenfor døren på Svensenga og Korsvoll.">
+  <meta property="og:url" content="https://svensenga.no/turguider.html">
+  <meta property="og:image" content="https://svensenga.no/assets/images/maridalsvannet.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P158V1H4FG"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-P158V1H4FG');
   </script>
-
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4666810770474236"
-     crossorigin="anonymous"></script>
-
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --text: #0f172a;
-      --text-muted: #64748b;
-      --primary: #2563eb;
-      --border: #e2e8f0;
-    }
-
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      margin: 0;
-      padding: 1rem 0.75rem;
-      line-height: 1.6;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    header {
-      margin-bottom: 1.5rem;
-      text-align: center;
-    }
-
-    h1 {
-      margin: 0 0 0.25rem 0;
-      font-size: 1.6rem;
-    }
-
-    .nav-bar {
-      display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 0.75rem;
-      flex-wrap: wrap;
-    }
-
-    .nav-link {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      font-weight: 500;
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      transition: all 0.15s ease;
-    }
-
-    .nav-link:hover {
-      border-color: var(--primary);
-      color: var(--primary);
-    }
-
-    .nav-link.active {
-      background: var(--primary);
-      color: #ffffff;
-      border-color: var(--primary);
-    }
-
-    .content-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.35rem;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-    }
-
-    .card h2 {
-      margin-top: 0;
-      font-size: 1.25rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.5rem;
-      color: var(--text);
-    }
-
-    .route-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 0.85rem;
-    }
-
-    .meta-tag {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 0.2rem 0.65rem;
-      border-radius: 6px;
-    }
-
-    .card p {
-      margin: 0 0 0.9rem 0;
-      font-size: 0.96rem;
-      color: #334155;
-    }
-
-    .card p:last-child {
-      margin-bottom: 0;
-    }
-
-    footer {
-      margin-top: 2rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-
-    footer a {
-      color: var(--primary);
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4666810770474236" crossorigin="anonymous"></script>
 </head>
 <body>
+  <a href="#innhold" class="skip-link">Hopp til hovedinnhold</a>
 
-  <div class="container">
-    <header>
-      <h1>Svensenga & Korsvoll Nabolag</h1>
-      <p style="margin: 0; color: var(--text-muted);">Turguider for Nordmarka, Maridalen og Akerselva</p>
-      <nav class="nav-bar" aria-label="Hovedmeny">
-        <a href="index.html" class="nav-link">Sanntid & Vær</a>
-        <a href="nabolaget.html" class="nav-link">Om nabolaget</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="svensenga.no forside">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">svensenga.no</span>
+          <span class="brand-sub">Svensenga · Korsvoll · Brekke</span>
+        </span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Åpne meny" aria-expanded="false" aria-controls="main-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Hovedmeny">
+        <a href="/" class="nav-link">Sanntid &amp; Vær</a>
         <a href="turguider.html" class="nav-link active">Turguider</a>
-        <a href="personvern.html" class="nav-link">Om siden & Personvern</a>
+        <a href="nabolaget.html" class="nav-link">Om nabolaget</a>
+        <a href="kollektiv.html" class="nav-link">Kollektiv</a>
+        <a href="praktisk.html" class="nav-link">Praktisk &amp; FAQ</a>
+        <a href="om-oss.html" class="nav-link">Om oss</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main class="content-stack">
+  <main id="innhold" class="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Brødsmulesti">
+        <a href="/">Forside</a> &rsaquo; <span>Turguider</span>
+      </nav>
 
-      <article class="card">
-        <h2>1. Rundtur rundt Maridalsvannet på grus og asfalt</h2>
-        <div class="route-meta">
-          <span class="meta-tag">Sykkel / Løping</span>
-          <span class="meta-tag">Ca. 18 km</span>
-          <span class="meta-tag">Sesong: Vår – Høst</span>
+      <section class="page-hero">
+        <div class="page-hero-media">
+          <img src="assets/images/maridalsvannet.jpg" alt="Grusvei langs Maridalsvannet med utsikt mot Nordmarka og kirkeruinene" width="1200" height="675">
         </div>
-        <p>
-          En klassisk runde for både grussykling, hybridsykkel og lengre løpeturer med start rett utenfor døren på Svensenga og Korsvoll. Turen tar deg gjennom det åpne kulturlandskapet i Maridalen med flott utsikt over Oslos største drikkevannskilde.
-        </p>
-        <p>
-          Start nordover fra Svensenga mot Brekke og ta inn på den bilfrie grusveien på vestsiden av Maridalsvannet forbi Sander og opp mot Hammeren. Ved Hammeren krysser du Skjærsjøelva og følger Maridalsveien eller turveiene på østsiden via Kirkeruinene og Låkeberget tilbake mot Kjelsås og Brekkedammen. Underlaget veksler mellom fast grusvei og lite trafikkert landevei.
-        </p>
-      </article>
-
-      <article class="card">
-        <h2>2. Fra Korsvoll inn til Ullevålseter og Skjennungstua</h2>
-        <div class="route-meta">
-          <span class="meta-tag">Ski / Fottur / Terrengsykkel</span>
-          <span class="meta-tag">10–14 km tur/retur</span>
-          <span class="meta-tag">Sesong: Helårs</span>
+        <div class="page-hero-body">
+          <span class="eyebrow">Ut på tur rett fra døren</span>
+          <h1>Turguider fra Svensenga, Korsvoll og Brekke</h1>
+          <p class="lead">
+            Enten du vil sykle rundt Maridalsvannet, trille barnevogn langs Akerselva, spenne på deg skiene opp mot Ullevålseter eller se solnedgangen fra Grefsenkollen – her finner du våre gjennomarbeidede lokalguider.
+          </p>
         </div>
-        <p>
-          Fra Brekke og Korsvoll kommer du raskt opp i høyden i Nordmarka uten å måtte ta bil eller bane til Sognsvann eller Frognerseteren. Følg turveien fra Brekke oppover langs Skjærsjøelva mot Linnerudkollen eller ta lysløypa via Lyn-hytta og Nedre Blanksjø.
-        </p>
-        <p>
-          På Ullevålseter serveres ferske boller og varm drikke hele året. Ønsker du en litt lengre tur med storslått utsikt over Oslofjorden og Bærumsmarka, fortsetter du opp bakkene til Skjennungstua. Om vinteren kjøres det doble klassiske spor og skøytetraseer gjennom hele dette området så snart snøen legger seg.
-        </p>
-      </article>
+      </section>
 
-      <article class="card">
-        <h2>3. Langs Akerselva fra Maridalsvannet til sentrum</h2>
-        <div class="route-meta">
-          <span class="meta-tag">Fottur / Hverdagssykling</span>
-          <span class="meta-tag">Ca. 8–9 km én vei</span>
-          <span class="meta-tag">Sesong: Helårs</span>
+      <!-- Filter Bar -->
+      <section class="section" aria-label="Filtrer turguider">
+        <div class="card">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
+            <div class="stop-tabs" role="group" aria-label="Filtrer på aktivitet">
+              <button type="button" class="pill-btn active" data-trail-filter="alle">Alle guider (7)</button>
+              <button type="button" class="pill-btn" data-trail-filter="fottur">Fottur</button>
+              <button type="button" class="pill-btn" data-trail-filter="sykkel">Sykkel &amp; Løping</button>
+              <button type="button" class="pill-btn" data-trail-filter="ski">Ski &amp; Vinter</button>
+              <button type="button" class="pill-btn" data-trail-filter="sommer">Bading &amp; Sommer</button>
+              <button type="button" class="pill-btn" data-trail-filter="familie">Barnevennlig</button>
+              <button type="button" class="pill-btn" data-trail-filter="kultur">Kultur &amp; Historie</button>
+            </div>
+            <span id="trail-count" class="meta-pill">Viser 7 av 7 turguider</span>
+          </div>
         </div>
-        <p>
-          Turveien langs Akerselva starter ved osen på Kjelsås / Brekke, bare få minutters gange fra Svensenga. Herfra følger du gang- og sykkelveien sørover gjennom hele Oslo helt ned til Bjørvika.
-        </p>
-        <p>
-          Underveis passerer du badeplassene ved Brekkedammen og Stilla, Norsk Teknisk Museum på Frysja, de gamle industribyggene i Nydalen, Myraløkka, Hønse-Lovisas hus ved Beierbrua og Grünerløkka. Ruten er nesten helt uten biltrafikk og har jevn slak nedoverbakke sørover, noe som gjør den ideell for barnevogn, søndagstur eller rask sykkelpendling til sentrum. Returen tar du enkelt med buss 54 tilbake til Korsvoll.
-        </p>
-      </article>
+      </section>
 
-      <article class="card">
-        <h2>4. Kveldstur til Grefsenkollen via Kjelsås</h2>
-        <div class="route-meta">
-          <span class="meta-tag">Fottur / Terrengløping</span>
-          <span class="meta-tag">Ca. 7 km tur/retur</span>
-          <span class="meta-tag">Sesong: Vår – Høst</span>
+      <!-- Trail Cards Grid -->
+      <section class="section" aria-label="Oversikt over guider">
+        <div class="grid-3">
+          <a href="guider/maridalsvannet-rundt.html" class="guide-card" data-trail-tags="sykkel,fottur,sommer">
+            <img src="assets/images/maridalsvannet.jpg" alt="Maridalsvannet og Margaretakirken sett fra grusveien" class="guide-card-img" loading="lazy" width="1200" height="675">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Sykkel / Løping</span>
+                <span class="tag tag-neutral">Ca. 18 km</span>
+                <span class="tag tag-neutral">Vår–Høst</span>
+              </div>
+              <h3>Maridalsvannet rundt på grus og landevei</h3>
+              <p>Oslos fineste runde rett utenfor døren: via Brekke, Sander, Hammeren, Margaretakirken (1250) og Låkeberget tilbake over Kjelsås.</p>
+              <span class="guide-card-cta">Les full rute- og etappeguide &rarr;</span>
+            </div>
+          </a>
+
+          <a href="guider/nordmarka-ullevalseter.html" class="guide-card" data-trail-tags="fottur,sykkel,ski">
+            <img src="assets/images/nordmarka-ski.jpg" alt="Skiløype og grusvei gjennom Nordmarka mot Ullevålseter" class="guide-card-img" loading="lazy" width="1200" height="675">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Ski / Fottur / Sykkel</span>
+                <span class="tag tag-neutral">12–16 km t/r</span>
+                <span class="tag tag-neutral">Helårs</span>
+              </div>
+              <h3>Fra Korsvoll og Brekke til Ullevålseter &amp; Skjennungstua</h3>
+              <p>To gode traseer inn i Nordmarka uten bil eller T-bane: via Sognsvann og Lyn-hytta eller via Hammeren og Skjærsjøelva, med boller på Ullevålseter.</p>
+              <span class="guide-card-cta">Les hele turguiden &rarr;</span>
+            </div>
+          </a>
+
+          <a href="guider/akerselva-til-sentrum.html" class="guide-card" data-trail-tags="fottur,sykkel,familie,kultur">
+            <img src="assets/images/akerselva-brekke.jpg" alt="Turvei B10 og gangbro over øvre Akerselva" class="guide-card-img" loading="lazy" width="1200" height="675">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Fottur / Barnevogn / Sykkel</span>
+                <span class="tag tag-neutral">8,2 km én vei</span>
+                <span class="tag tag-neutral">Helårs</span>
+              </div>
+              <h3>Langs Akerselva fra Maridalsvannet til Bjørvika</h3>
+              <p>Bilfri turvei B10 med slak nedoverbakke forbi 20 fosser, 46 bruer, Teknisk Museum, Nydalen, Sagene og Grünerløkka – og buss 54 hjem igjen.</p>
+              <span class="guide-card-cta">Les hele etappeguiden &rarr;</span>
+            </div>
+          </a>
+
+          <a href="guider/grefsenkollen-kjelsas.html" class="guide-card" data-trail-tags="fottur,sommer">
+            <img src="assets/images/grefsenkollen.jpg" alt="Solnedgang over Oslo og Oslofjorden fra Grefsenkollen" class="guide-card-img" loading="lazy" width="1200" height="675">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Topptur / Terrengløping</span>
+                <span class="tag tag-neutral">Ca. 7 km t/r</span>
+                <span class="tag tag-neutral">Vår–Høst</span>
+              </div>
+              <h3>Kveldstur til Grefsenkollen (379 moh.) via Kjelsås</h3>
+              <p>Frisk motbakke gjennom skogen i Lillomarka til byens beste utsiktspunkt i kveldssol, med forslag til rundløype tilbake mot Oset og Brekke.</p>
+              <span class="guide-card-cta">Les turguiden &rarr;</span>
+            </div>
+          </a>
+
+          <a href="guider/badeplasser-akerselva.html" class="guide-card" data-trail-tags="sommer,familie">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Bading &amp; Sommer</span>
+                <span class="tag tag-neutral">5–12 min gange</span>
+                <span class="tag tag-neutral">Sommer</span>
+              </div>
+              <h3>Badeplasser ved Brekkedammen, Stilla og Frysja</h3>
+              <p>Sammenligning av de lokale badeplassene langs øvre Akerselva, badevannsregler, sandvolleyball, grilling og hvorfor Maridalsvannet er stengt for bading.</p>
+              <span class="guide-card-cta">Les badeguiden &rarr;</span>
+            </div>
+          </a>
+
+          <a href="guider/skiloyper-nordmarka.html" class="guide-card" data-trail-tags="ski,familie">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Langrenn &amp; Lysløyper</span>
+                <span class="tag tag-neutral">3–25 km</span>
+                <span class="tag tag-neutral">Vinter</span>
+              </div>
+              <h3>Skiløyper og vinterguide fra Korsvoll og Brekke</h3>
+              <p>Slik kommer du deg ut i løypenettet uten å sette deg i bilkø på Sognsvann: kortrunder, kveldsturer i lysløypa, smøretips og føresjekk.</p>
+              <span class="guide-card-cta">Les vinterguiden &rarr;</span>
+            </div>
+          </a>
+
+          <a href="guider/lokalhistorie-brekke-frysja.html" class="guide-card" data-trail-tags="kultur,fottur,familie">
+            <div class="guide-card-body">
+              <div class="guide-card-meta">
+                <span class="tag">Historisk vandring</span>
+                <span class="tag tag-neutral">4–6 km</span>
+                <span class="tag tag-neutral">Helårs</span>
+              </div>
+              <h3>Lokalhistorie: Brekke sagbruk, Frysja og Margaretakirken</h3>
+              <p>Bli med på en kulturhistorisk vandring gjennom tømmerfløting på Brekke, Mustads spikerfabrikk på Frysja, middelalderkirken i Maridalen og Korsvollbanen.</p>
+              <span class="guide-card-cta">Les historieguiden &rarr;</span>
+            </div>
+          </a>
         </div>
-        <p>
-          For en frisk ettermiddagstur med panoraoutsikt over hele Oslo og fjorden krysser du Akerselva ved Brekkedammen eller Frysja og går oppover mot Kjelsås stasjon. Derfra følger du de merkede stiene opp gjennom skogen i Lillomarka mot Grefsenkollen (379 moh.).
-        </p>
-        <p>
-          Turen byr på fin stigning på skogssti, og på toppen venter en av byens beste utsiktsplasser i kveldssolen før du følger stiene ned igjen mot Oset og Brekke.
-        </p>
-      </article>
+      </section>
 
-    </main>
+      <!-- Comparison Table -->
+      <section class="section" aria-label="Sammenligningstabell for turer">
+        <div class="card">
+          <h2>Hurtigoversikt: Sammenlign de lokale turene</h2>
+          <p style="margin-top:0;color:var(--ink-secondary);font-size:0.94rem;">
+            Tabellen under hjelper deg å velge rute basert på hvor lang tid du har, om du går med barnevogn eller sykler, og hvor lett det er å ta bussen tilbake.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tur / Guide</th>
+                  <th>Distanse</th>
+                  <th>Tidsbruk</th>
+                  <th>Underlag</th>
+                  <th>Vanskelighetsgrad</th>
+                  <th>Retur med buss</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="guider/maridalsvannet-rundt.html"><strong>Maridalsvannet rundt</strong></a></td>
+                  <td>Ca. 18 km</td>
+                  <td>1–1,5 t sykkel / 3,5 t fots</td>
+                  <td>Grusvei og asfalt</td>
+                  <td>Middels</td>
+                  <td>Buss 51 fra Hammeren/Låkeberget</td>
+                </tr>
+                <tr>
+                  <td><a href="guider/nordmarka-ullevalseter.html"><strong>Ullevålseter &amp; Skjennungstua</strong></a></td>
+                  <td>12–16 km t/r</td>
+                  <td>2–3,5 t</td>
+                  <td>Skogsbilvei / sti / skiløype</td>
+                  <td>Middels (jevn stigning)</td>
+                  <td>Evt. T-bane fra Sognsvann / buss 51</td>
+                </tr>
+                <tr>
+                  <td><a href="guider/akerselva-til-sentrum.html"><strong>Akerselva til Bjørvika</strong></a></td>
+                  <td>8,2 km én vei</td>
+                  <td>2 t fots / 30 min sykkel</td>
+                  <td>Fast grus og asfalt (barnevognvennlig)</td>
+                  <td>Lett (slak nedoverbakke)</td>
+                  <td>Buss 54 hele strekningen</td>
+                </tr>
+                <tr>
+                  <td><a href="guider/grefsenkollen-kjelsas.html"><strong>Grefsenkollen via Kjelsås</strong></a></td>
+                  <td>Ca. 7 km t/r</td>
+                  <td>1,5–2 t</td>
+                  <td>Skogssti med røtter og stein</td>
+                  <td>Middels (ca. 240 høydemeter)</td>
+                  <td>Buss 54 fra Kjelsås / buss 56B</td>
+                </tr>
+                <tr>
+                  <td><a href="guider/badeplasser-akerselva.html"><strong>Brekkedammen &amp; Frysja</strong></a></td>
+                  <td>0,5–1,5 km</td>
+                  <td>5–15 min gange</td>
+                  <td>Gangvei og gressplen</td>
+                  <td>Svært lett (barnevennlig)</td>
+                  <td>Gange / buss 54 fra Frysja</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-muted);">
+            <strong>Husk før tur:</strong> Sjekk alltid <a href="/">time-for-time-værvarsel på forsiden</a> og husk <a href="praktisk.html#markaregler">båndtvang (1. april–20. august) og bålforbud (15. april–15. september)</a> i Marka.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
 
-    <footer>
-      <p>
-        &copy; svensenga.no | <a href="index.html">Forside</a> &middot; <a href="nabolaget.html">Om nabolaget</a> &middot; <a href="turguider.html">Turguider</a> &middot; <a href="personvern.html">Personvern</a><br>
-        Data levert av MET/Yr, Entur/Ruter & Netatmo
-      </p>
-    </footer>
-  </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">svensenga.no</p>
+          <p class="footer-desc">Uavhengig lokalportal for Svensenga, Korsvoll og Brekke i Bydel Nordre Aker, Oslo.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Utforsk</h3>
+          <ul>
+            <li><a href="/">Sanntid &amp; Vær</a></li>
+            <li><a href="nabolaget.html">Om nabolaget</a></li>
+            <li><a href="turguider.html">Alle turguider</a></li>
+            <li><a href="kollektiv.html">Kollektivguide</a></li>
+            <li><a href="praktisk.html">Praktisk &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Populære guider</h3>
+          <ul>
+            <li><a href="guider/maridalsvannet-rundt.html">Maridalsvannet rundt</a></li>
+            <li><a href="guider/nordmarka-ullevalseter.html">Til Ullevålseter</a></li>
+            <li><a href="guider/akerselva-til-sentrum.html">Langs Akerselva</a></li>
+            <li><a href="guider/badeplasser-akerselva.html">Badeplasser på Brekke</a></li>
+            <li><a href="guider/skiloyper-nordmarka.html">Skiløyper i Nordmarka</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Om portalen</h3>
+          <ul>
+            <li><a href="om-oss.html">Om svensenga.no</a></li>
+            <li><a href="kontakt.html">Kontakt oss</a></li>
+            <li><a href="personvern.html">Personvern &amp; cookies</a></li>
+            <li><a href="guider/lokalhistorie-brekke-frysja.html">Lokalhistorie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 svensenga.no · Uavhengig nabolagsportal for Svensenga &amp; Korsvoll</span>
+        <span>Åpne data fra MET/Yr, Entur/Ruter, Netatmo &amp; OpenStreetMap</span>
+      </div>
+    </div>
+  </footer>
 
+  <script src="assets/app.js"></script>
 </body>
 </html>

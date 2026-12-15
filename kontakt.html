@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt oss – Send tips eller meld feil | svensenga.no</title>
+  <meta name="description" content="Kontakt redaksjonen bak svensenga.no for tips til lokale turguider, tilbakemeldinger, oppdateringer eller melding om tekniske feil på sanntidsvisningen.">
+  <link rel="canonical" href="https://svensenga.no/kontakt.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:site_name" content="svensenga.no">
+  <meta property="og:title" content="Kontakt svensenga.no">
+  <meta property="og:description" content="Ta kontakt med redaksjonen bak nabolagsportalen svensenga.no.">
+  <meta property="og:url" content="https://svensenga.no/kontakt.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P158V1H4FG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-P158V1H4FG');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4666810770474236" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a href="#innhold" class="skip-link">Hopp til hovedinnhold</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="svensenga.no forside">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-name">svensenga.no</span>
+          <span class="brand-sub">Svensenga · Korsvoll · Brekke</span>
+        </span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Åpne meny" aria-expanded="false" aria-controls="main-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Hovedmeny">
+        <a href="/" class="nav-link">Sanntid &amp; Vær</a>
+        <a href="turguider.html" class="nav-link">Turguider</a>
+        <a href="nabolaget.html" class="nav-link">Om nabolaget</a>
+        <a href="kollektiv.html" class="nav-link">Kollektiv</a>
+        <a href="praktisk.html" class="nav-link">Praktisk &amp; FAQ</a>
+        <a href="om-oss.html" class="nav-link">Om oss</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innhold" class="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Brødsmulesti">
+        <a href="/">Forside</a> &rsaquo; <span>Kontakt oss</span>
+      </nav>
+
+      <section class="page-hero">
+        <div class="page-hero-body">
+          <span class="eyebrow">Tilbakemeldinger &amp; tips</span>
+          <h1>Kontakt svensenga.no</h1>
+          <p class="lead">
+            Har du innspill til nye turguider, lokalhistoriske tips, rettelser eller opplever du tekniske feil på sanntids- eller værvisningen? Ta gjerne kontakt!
+          </p>
+        </div>
+      </section>
+
+      <div class="grid-2">
+        <section class="card">
+          <h2>Send en melding</h2>
+          <p style="color:var(--ink-secondary);font-size:0.93rem;margin-top:0;">
+            Fyll ut feltene under for å åpne en ferdig adressert e-post i e-postprogrammet ditt, eller send e-post direkte til <a href="mailto:kontakt@svensenga.no"><strong>kontakt@svensenga.no</strong></a>.
+          </p>
+
+          <form id="contact-form" class="form-grid">
+            <div class="form-field">
+              <label for="contact-topic">Tema</label>
+              <select id="contact-topic" name="topic">
+                <option value="Tips til innhold eller turguide">Tips til innhold eller turguide</option>
+                <option value="Rettelse eller oppdatering">Rettelse eller oppdatering</option>
+                <option value="Teknisk feil (buss/vær/kart)">Teknisk feil (buss/vær/kart)</option>
+                <option value="Personvern eller generelt spørsmål">Personvern eller generelt spørsmål</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-name">Navn (valgfritt)</label>
+              <input type="text" id="contact-name" name="name" placeholder="Ditt navn">
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Melding</label>
+              <textarea id="contact-message" name="message" rows="5" required placeholder="Skriv din melding, tips eller tilbakemelding her…"></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn-primary">Åpne e-post til kontakt@svensenga.no</button>
+            </div>
+
+            <div id="contact-feedback" class="callout hidden" role="status"></div>
+          </form>
+        </section>
+
+        <section class="card">
+          <h2>Direkte kontakt og ansvar</h2>
+          <p style="color:var(--ink-secondary);margin-top:0;">
+            <strong>E-post:</strong> <a href="mailto:kontakt@svensenga.no">kontakt@svensenga.no</a><br>
+            <strong>Område:</strong> Svensenga / Korsvoll, 0876 Oslo (Bydel Nordre Aker)
+          </p>
+
+          <h3>Viktig å merke seg</h3>
+          <p style="color:var(--ink-secondary);font-size:0.93rem;">
+            svensenga.no er en uavhengig lokalportal og representerer ikke styret i Svensenga Sameie, Oslo kommune eller Ruter.
+          </p>
+          <ul style="color:var(--ink-secondary);font-size:0.93rem;padding-left:1.25rem;">
+            <li><strong>Saker som gjelder Svensenga Sameie</strong> (felleskostnader, parkering, garasjekoder, vedlikehold): Bruk beboerportalen på <a href="https://vibbo.no/svensenga---like-nummer" target="_blank" rel="noopener">Vibbo</a>.</li>
+            <li><strong>Billett- og rutespørsmål:</strong> Kontakt <a href="https://ruter.no/" target="_blank" rel="noopener">Ruter kundeservice</a>.</li>
+            <li><strong>Brøyting, gatelys eller skader på turvei:</strong> Meld direkte til Oslo kommune via <a href="https://bymelding.no/" target="_blank" rel="noopener">Bymelding</a>.</li>
+          </ul>
+          <p style="color:var(--ink-muted);font-size:0.88rem;margin-bottom:0;">
+            Vi lagrer ingen personopplysninger på denne nettsiden. Les mer i vår <a href="personvern.html">personvernerklæring</a>.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">svensenga.no</p>
+          <p class="footer-desc">Uavhengig lokalportal for Svensenga, Korsvoll og Brekke i Bydel Nordre Aker, Oslo.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Utforsk</h3>
+          <ul>
+            <li><a href="/">Sanntid &amp; Vær</a></li>
+            <li><a href="nabolaget.html">Om nabolaget</a></li>
+            <li><a href="turguider.html">Alle turguider</a></li>
+            <li><a href="kollektiv.html">Kollektivguide</a></li>
+            <li><a href="praktisk.html">Praktisk &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Populære guider</h3>
+          <ul>
+            <li><a href="guider/maridalsvannet-rundt.html">Maridalsvannet rundt</a></li>
+            <li><a href="guider/nordmarka-ullevalseter.html">Til Ullevålseter</a></li>
+            <li><a href="guider/akerselva-til-sentrum.html">Langs Akerselva</a></li>
+            <li><a href="guider/badeplasser-akerselva.html">Badeplasser på Brekke</a></li>
+            <li><a href="guider/skiloyper-nordmarka.html">Skiløyper i Nordmarka</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Om portalen</h3>
+          <ul>
+            <li><a href="om-oss.html">Om svensenga.no</a></li>
+            <li><a href="kontakt.html">Kontakt oss</a></li>
+            <li><a href="personvern.html">Personvern &amp; cookies</a></li>
+            <li><a href="guider/lokalhistorie-brekke-frysja.html">Lokalhistorie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 svensenga.no · Uavhengig nabolagsportal for Svensenga &amp; Korsvoll</span>
+        <span>Åpne data fra MET/Yr, Entur/Ruter, Netatmo &amp; OpenStreetMap</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
