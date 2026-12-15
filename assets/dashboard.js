@@ -485,15 +485,68 @@ async function updateTransitBoard() {
   }
 }
 
+// ============================================================================
+// 3. SAVED PREFERENCES (localStorage)
+// ============================================================================
+// Only stores the visitor's chosen weather view and stop preset on their own
+// device. No personal data, never sent anywhere.
+
+const PREF_KEYS = {
+  weatherView: "svensenga:weatherView",
+  stopPreset: "svensenga:stopPreset",
+};
+const VALID_WEATHER_VIEWS = ["hourly", "daily"];
+
+function readPref(key, isValid) {
+  try {
+    const value = window.localStorage.getItem(key);
+    return value !== null && isValid(value) ? value : null;
+  } catch (err) {
+    return null; // Storage blocked (private mode, disabled cookies, etc.)
+  }
+}
+
+function writePref(key, value) {
+  try {
+    window.localStorage.setItem(key, value);
+  } catch (err) {
+    // Ignore: preferences are a convenience, not a requirement.
+  }
+}
+
+function setActiveButton(selector, attr, value) {
+  document.querySelectorAll(selector).forEach((b) => {
+    const isActive = b.getAttribute(attr) === value;
+    b.classList.toggle("active", isActive);
+    if (b.getAttribute("role") === "tab") {
+      b.setAttribute("aria-selected", String(isActive));
+    } else {
+      b.setAttribute("aria-pressed", String(isActive));
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  // Restore saved preferences before the first render/fetch
+  const savedView = readPref(PREF_KEYS.weatherView, (v) =>
+    VALID_WEATHER_VIEWS.includes(v)
+  );
+  if (savedView) weatherView = savedView;
+
+  const savedPreset = readPref(PREF_KEYS.stopPreset, (v) =>
+    Object.prototype.hasOwnProperty.call(STOP_PRESETS, v)
+  );
+  if (savedPreset) activeStopPreset = savedPreset;
+
+  setActiveButton("[data-weather-tab]", "data-weather-tab", weatherView);
+  setActiveButton("[data-stop-preset]", "data-stop-preset", activeStopPreset);
+
   // Weather tabs
   document.querySelectorAll("[data-weather-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
       weatherView = btn.getAttribute("data-weather-tab");
-      document
-        .querySelectorAll("[data-weather-tab]")
-        .forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
+      setActiveButton("[data-weather-tab]", "data-weather-tab", weatherView);
+      writePref(PREF_KEYS.weatherView, weatherView);
       renderWeatherView();
     });
   });
@@ -502,10 +555,8 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-stop-preset]").forEach((btn) => {
     btn.addEventListener("click", () => {
       activeStopPreset = btn.getAttribute("data-stop-preset");
-      document
-        .querySelectorAll("[data-stop-preset]")
-        .forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
+      setActiveButton("[data-stop-preset]", "data-stop-preset", activeStopPreset);
+      writePref(PREF_KEYS.stopPreset, activeStopPreset);
       updateTransitBoard();
     });
   });
